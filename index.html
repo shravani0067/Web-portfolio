@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button onclick="toggleDarkMode()">Toggle Dark Mode</button>
+
+  </header>
+
+  <main>
+    <section id="about">
+      <h1>About Me</h1>
+      <p>Hello! I'm  Shravani Deokar, an aspiring web developer...</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Teamwork</li>
+      </ul>
+      
+      <div>
+        <label>HTML</label>
+        <progress value="80" max="100"></progress>
+      </div>
+      
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <p>Project 1 - Farmer Management System- Developed farmer management system for crops, expenses, fertilizers, and pesticides</p>
+      <p>Project 2 - Tourism Management System-Developed sustainable tourism system to enhance experiences and optimize operations.</p>
+    </section>
+
+    <section id="resume">
+      <h2>Resume</h2>
+      <a href="file:///C:/Users/abc/Downloads/shravani%20resume.pdf" target="_blank">Download My Resume</a>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form id="contactForm">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
